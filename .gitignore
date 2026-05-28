@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Secrets & local config
+.env
+
+# Runtime outputs (heatmaps, screenshots, overlays generated per analysis)
+output/
+
+# Images — block by default, allow committed assets
+*.png
+*.jpg
+*.jpeg
+!assets/*.png
+!assets/*.jpg
+
+# Caches & logs
+.cache/
+*.log
+
+# PyInstaller build artifacts (regenerable)
+build/
+dist/
+*.spec.bak
+
+# Inno Setup output
+installer-output/
+
+# Local PowerShell helper scripts (install / run / build wrappers — not
+# required for operation, reproducible from README commands)
+*.ps1
+scripts/build_icon.py
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
