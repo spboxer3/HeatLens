@@ -10,7 +10,7 @@
 
 ## 下載安裝
 
-到 [**Releases**](../../releases) 下載最新的 `HeatLens-Setup-x.y.z.exe`,雙擊執行,跟著精靈安裝即可。
+到 [**Releases**](../../releases) 下載最新的 `HeatLens-Setup.exe`,雙擊執行,跟著精靈安裝即可。
 
 **系統需求**:Windows 10 / 11(64-bit)
 
